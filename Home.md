@@ -15,4 +15,8 @@ The Hero web part with the links at the top of the page isn't a bad start. It's 
 * Quick access to instructions and SOPs
 * Personnel directory
 
+# Documents and OneNote
+
+For all of [these reasons](https://uthtmc-my.sharepoint.com/personal/michael_b_cannell_uth_tmc_edu/_layouts/OneNote.aspx?id=%2Fpersonal%2Fmichael_b_cannell_uth_tmc_edu%2FDocuments%2FMy%20Notebook%20%40%20Work&wd=target%28SOPs.one%7CAFE23236-22C5-2146-879F-5F43B7A58817%2F[Overview](onenote:https://uthtmc-my.sharepoint.com/personal/michael_b_cannell_uth_tmc_edu/Documents/My%20Notebook%20@%20Work/SOPs.one#Overview&section-id={AFE23236-22C5-2146-879F-5F43B7A58817}&page-id={CCEC6B5E-8CB0-6345-8080-10B85C7C1C21}&end)%7CCCEC6B5E-8CB0-6345-8080-10B85C7C1C21%2F%29
+onenote:https://uthtmc-my.sharepoint.com/personal/michael_b_cannell_uth_tmc_edu/Documents/My%20Notebook%20@%20Work/SOPs.one#Overview&section-id={AFE23236-22C5-2146-879F-5F43B7A58817}&page-id={CCEC6B5E-8CB0-6345-8080-10B85C7C1C21}&end), I'm thinking about using Word documents instead of OneNote notes for SOPs, meeting minutes, etc. I can access them all from the documents section of my [homepage](https://uthtmc.sharepoint.com/sites/SPHCannellPrivate/). However, I need to also sync them with OneDrive so that they are available offline. 
 
